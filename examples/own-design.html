@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A design of your own | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>A design of your own</h1>
+<p>Start from a finished look, then change what you like. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="film"></div>
+<script src="../dist/ps-youtube-player.min.js"></script>
+<script>
+PSYouTube.youTubePlayer('#film', {
+  video: 'https://youtu.be/eRsGyueVLvQ',
+  title: 'Sintel',
+  look: 'paper',
+  color: '#1f5f4a',
+  panel: '#eef3ea',
+  borderColor: '#b9c9b4',
+  tint: '#1f3d2e',
+  goText: 'Watch the film',
+  goAt: 'bottom',
+  cover: true,
+  controls: 'play time gap rate sound full',
+});
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>

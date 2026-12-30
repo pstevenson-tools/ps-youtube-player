@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A playlist that lives on YouTube | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>A playlist that lives on YouTube</h1>
+<p>Add a video on YouTube, and it shows up here by itself. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="channel"></div>
+<script src="../dist/ps-youtube-player.min.js"></script>
+<script>
+PSYouTube.youTubePlayer('#channel', {
+  playlist: 'https://www.youtube.com/playlist?list=PL6B3937A5D230E335',
+  tab: 'playlist',
+  rows: 'cards',
+});
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>

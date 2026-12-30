@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eight looks | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>The eight looks</h1>
+<p>Pick one. Each is a starting point, and every setting can be changed. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div class="row" id="names"></div>
+<div id="box"></div>
+<script src="../dist/ps-youtube-player.min.js"></script>
+<script>
+let player;
+function show(look) {
+  player?.stop();
+  player = PSYouTube.youTubePlayer('#box', {
+    look,
+    playlist: [
+      { video: 'aqz-KE-bpKQ', title: 'Big Buck Bunny', length: '10:34', chapters: '0:00 Good morning\n2:40 A quarter of the way\n5:18 Halfway' },
+      { video: 'eRsGyueVLvQ', title: 'Sintel' },
+      { video: 'R6MlUcmOul8', title: 'Tears of Steel' },
+      { video: 'TLkA0RELQ1g', title: 'Elephants Dream' },
+    ],
+    tab: 'playlist',
+  });
+  for (const b of document.querySelectorAll('#names button')) b.setAttribute('aria-pressed', b.textContent === look);
+}
+for (const look of Object.keys(PSYouTube.playerLooks)) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = look;
+  b.addEventListener('click', () => show(look));
+  document.querySelector('#names').append(b);
+}
+show(location.hash.slice(1) || 'classic');
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>

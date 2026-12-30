@@ -1,0 +1,42 @@
+{
+  "name": "ps-youtube-player",
+  "version": "1.3.2",
+  "description": "Your own design on a YouTube video or playlist, with chapters. Eight looks, no API key, and no YouTube player until someone presses play.",
+  "keywords": [
+    "youtube",
+    "youtube-player",
+    "youtube-embed",
+    "youtube-iframe-api",
+    "video-player",
+    "playlist",
+    "chapters",
+    "lazy-loading",
+    "accessibility",
+    "javascript"
+  ],
+  "homepage": "https://app.p-stevenson.com/dev-tools/youtube-player/",
+  "bugs": "https://github.com/pstevenson-tools/ps-youtube-player/issues",
+  "license": "MIT",
+  "author": "Peter Stevenson (https://app.p-stevenson.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pstevenson-tools/ps-youtube-player.git"
+  },
+  "main": "dist/ps-youtube-player.js",
+  "module": "dist/ps-youtube-player.mjs",
+  "types": "dist/ps-youtube-player.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/ps-youtube-player.d.ts",
+      "import": "./dist/ps-youtube-player.mjs",
+      "default": "./dist/ps-youtube-player.js"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "unpkg": "dist/ps-youtube-player.min.js",
+  "jsdelivr": "dist/ps-youtube-player.min.js",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One video with chapters | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>One video with chapters</h1>
+<p>Press a chapter to go there. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="tour"></div>
+<script src="../dist/ps-youtube-player.min.js"></script>
+<script>
+PSYouTube.youTubePlayer('#tour', {
+  video: 'https://www.youtube.com/watch?v=aqz-KE-bpKQ',
+  title: 'Big Buck Bunny',
+  color: '#ff7a1a',
+  chapters: '0:00 Good morning\n2:40 A quarter of the way\n5:18 Halfway\n9:00 Nearly there',
+});
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>

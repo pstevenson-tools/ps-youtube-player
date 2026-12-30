@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>With import | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>With import</h1>
+<p>The same player as a module, for sites with a build step or without one. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="box"></div>
+<script type="module">
+import { youTubePlayer } from '../dist/ps-youtube-player.mjs';
+
+youTubePlayer('#box', { video: 'aqz-KE-bpKQ', title: 'Big Buck Bunny', look: 'glass' });
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>

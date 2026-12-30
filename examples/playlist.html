@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your own playlist | ps-youtube-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Your own playlist</h1>
+<p>You pick the order, the titles and the chapters. When one ends, the next one starts. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="series"></div>
+<script src="../dist/ps-youtube-player.min.js"></script>
+<script>
+PSYouTube.youTubePlayer('#series', {
+  look: 'classroom',
+  playlistName: 'Films',
+  tab: 'playlist',
+  playlist: [
+    { video: 'https://youtu.be/aqz-KE-bpKQ', title: 'Big Buck Bunny', length: '10:34', chapters: '0:00 Good morning\n5:18 Halfway' },
+    { video: 'https://youtu.be/eRsGyueVLvQ', title: 'Sintel' },
+    { video: 'https://youtu.be/R6MlUcmOul8', title: 'Tears of Steel' },
+    { video: 'https://youtu.be/TLkA0RELQ1g', title: 'Elephants Dream' },
+  ],
+});
+</script>
+<!-- /code -->
+</main>
+</body>
+</html>
