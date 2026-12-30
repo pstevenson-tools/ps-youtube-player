@@ -2,7 +2,9 @@
 
 **Your own design on a YouTube video or a whole playlist**, with chapters people can press. No API key, nothing else to install, and no YouTube player on the page until somebody presses play.
 
-[Set one up without code](https://app.p-stevenson.com/dev-tools/youtube-player/) · [Download](https://app.p-stevenson.com/dev-tools/youtube-player/#download) · [Examples](examples) · [All options](#all-options)
+**▶ [Use it live in your browser](https://app.p-stevenson.com/dev-tools/youtube-player/)** on app.p-stevenson.com. No sign-up, and nothing to install.
+
+[Download](https://app.p-stevenson.com/dev-tools/youtube-player/#download) · [Examples](examples) · [All options](#all-options)
 
 ![The player with a dark panel, an orange play button, and four chapters listed under the video](screenshots/basic.jpg)
 
